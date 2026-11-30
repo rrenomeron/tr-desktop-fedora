@@ -59,7 +59,7 @@ COPY tr-osforge/reusable_scripting /oci/tr-osforge
 # the ublue main image will produce beta images before the actual release.
 # 
 # The convention for ublue-main is "latest" for current Fedora, and "gts" for Fedora-1
-FROM ghcr.io/ublue-os/silverblue-main:44@sha256:4c3fa993bfafe042acd150bc2f6c12d35a450bb9ce9169564c323da7bff1b7ac
+FROM ghcr.io/ublue-os/silverblue-main:44@sha256:4aa6bd261e120c89e697f03c671e8ba9f366236b664e5976915685359be4850d
 
 ARG IMAGE_NAME
 ARG TAG
