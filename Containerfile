@@ -45,7 +45,7 @@ COPY custom /custom
 COPY system_files /system_files
 # Copy from OCI containers to distinct subdirectories to avoid conflicts
 # Note: Renovate can automatically update these :latest tags to SHA-256 digests for reproducibility
-COPY --from=ghcr.io/projectbluefin/common:latest@sha256:e242d19d8c52c1865508e3986b975b597e742afb7444d51f18cf4d9d7ee9c07b /system_files /oci/common
+COPY --from=ghcr.io/projectbluefin/common:latest@sha256:45911e85eb8745e3d03a5cf7dd0a337322b223cc5c1c72e35161a77eb7c4bc38 /system_files /oci/common
 # This is the kernel from CoreOS
 COPY --from=ghcr.io/ublue-os/akmods:coreos-testing-44-x86_64@sha256:140dc4a64eead6818c580bf447d97d97d35006313723365c36af8e61e397dbf9 / /oci/akmods
 # This is brew
