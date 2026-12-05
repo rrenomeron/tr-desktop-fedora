@@ -37,3 +37,14 @@ dnf -y install pcsc-tools
 echo "Copying custom system files" 
 # Copy overridden system files
 cp -r /ctx/system_files/* /
+
+echo "Fixing Overview Issue in GNOME 51"
+
+echo "Installing No overview on start-up extension"
+/tmp/scripts/run_module.sh 'gnome-extensions' \
+  '{"type":"gnome-extensions","install":["No overview at start-up"]}'
+
+echo "Turning off overview blur in Blur My Shell"
+
+glib-compile-schemas /usr/share/glib-2.0/schemas
+
