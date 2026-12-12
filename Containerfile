@@ -47,7 +47,7 @@ COPY system_files /system_files
 # Note: Renovate can automatically update these :latest tags to SHA-256 digests for reproducibility
 COPY --from=ghcr.io/projectbluefin/common:latest /system_files /oci/common
 # This is the kernel from CoreOS
-COPY --from=ghcr.io/ublue-os/akmods:coreos-testing-45-x86_64 / /oci/akmods
+COPY --from=ghcr.io/ublue-os/akmods:coreos-stable-45-x86_64 / /oci/akmods
 # This is brew
 COPY --from=ghcr.io/ublue-os/brew:latest /system_files /oci/brew
 
