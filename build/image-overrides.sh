@@ -33,3 +33,12 @@ echo "Done"
 
 # Install pcsc-tools for smartcard debugging purposes
 dnf -y install pcsc-tools
+
+echo "Copying custom system files" 
+# Copy overridden system files
+cp -r /ctx/system_files/* /
+
+echo "Turning off overview blur in Blur My Shell for GNOME 51"
+
+glib-compile-schemas /usr/share/glib-2.0/schemas
+
