@@ -45,11 +45,11 @@ COPY custom /custom
 COPY system_files /system_files
 # Copy from OCI containers to distinct subdirectories to avoid conflicts
 # Note: Renovate can automatically update these :latest tags to SHA-256 digests for reproducibility
-COPY --from=ghcr.io/projectbluefin/common:latest /system_files /oci/common
+COPY --from=ghcr.io/projectbluefin/common:latest@sha256:b30498cf98e3dcdca67b6522c7c06f037a9c3c5e7e29cbef5ee0c7d162795b0b /system_files /oci/common
 # This is the kernel from CoreOS
-COPY --from=ghcr.io/ublue-os/akmods:coreos-stable-45-x86_64 / /oci/akmods
+COPY --from=ghcr.io/ublue-os/akmods:coreos-stable-45-x86_64@sha256:3e565fb56ebd12e9330bf62d7b02e825078ca33776e32b311b0f16f62390dddd / /oci/akmods
 # This is brew
-COPY --from=ghcr.io/ublue-os/brew:latest /system_files /oci/brew
+COPY --from=ghcr.io/ublue-os/brew:latest@sha256:24e334c634da33caac0b4e740780477195a1ef23651810edd89e3da3a519cd75 /system_files /oci/brew
 
 # Copy from submodule.  We put it under /oci for convenience
 COPY tr-osforge/reusable_scripting /oci/tr-osforge
@@ -59,7 +59,7 @@ COPY tr-osforge/reusable_scripting /oci/tr-osforge
 # the ublue main image will produce beta images before the actual release.
 # 
 # The convention for ublue-main is "latest" for current Fedora, and "gts" for Fedora-1
-FROM ghcr.io/ublue-os/silverblue-main:45
+FROM ghcr.io/ublue-os/silverblue-main:45@sha256:68f3fd744adebbb3e8daeb3b42cffbd6eecc679ae6ef6d57afc50994a5bfd064
 
 ARG IMAGE_NAME
 ARG TAG
