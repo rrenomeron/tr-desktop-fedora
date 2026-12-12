@@ -15,11 +15,13 @@ OSFORGE_SCRIPTS_TO_USE=(
     "tr-pki"
     "tr-ui"
     "brew"
+    "nextcloud-office"
     "google-chrome"
     "vscode"
     "cockpit"
     "virtualization"
     "docker"
+    "msedit"
 )
 
 if command -v dnf5; then
@@ -28,13 +30,13 @@ else
     export DNF_CMD=dnf
 fi
 
-# echo "=========================================================================================="
-# echo " STARTING $IMAGE_NAME OVERRIDES (PREBUILD)"
-# echo "=========================================================================================="
-# /ctx/build/image-overrides-prebuild.sh
-# echo "=========================================================================================="
-# echo " $IMAGE_NAME OVERRIDES (PREBUILD) FINISHED "
-# echo "=========================================================================================="
+echo "=========================================================================================="
+echo " STARTING $IMAGE_NAME OVERRIDES (PREBUILD)"
+echo "=========================================================================================="
+/ctx/build/image-overrides-prebuild.sh
+echo "=========================================================================================="
+echo " $IMAGE_NAME OVERRIDES (PREBUILD) FINISHED "
+echo "=========================================================================================="
 
 
 for scriptname in "${OSFORGE_SCRIPTS_TO_USE[@]}"; do
