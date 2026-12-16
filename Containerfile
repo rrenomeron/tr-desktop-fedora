@@ -48,7 +48,7 @@ COPY system_files /system_files
 COPY --from=ghcr.io/projectbluefin/common:latest@sha256:4a7c101a6a1beca58f3535a0f382c0e0da69aa34267a9cd926764fab16e5a3b8 /system_files /oci/common
 # This is the kernel from CoreOS
 #COPY --from=ghcr.io/ublue-os/akmods:coreos-stable-45-x86_64@sha256:a3e9df2bf3451ef95221033b9319e5a9fbe8e274a3c855f9bc9988796e3bd068 / /oci/akmods
-COPY --from=ghcr.io/ublue-os/akmods:main-45-x86_64 / /oci/akmods
+COPY --from=ghcr.io/ublue-os/akmods:main-45-x86_64@sha256:35de926ea7efa8bf515230614c5682a318b49d697c7201a31e8c0722ed1b4848 / /oci/akmods
 # This is brew
 COPY --from=ghcr.io/ublue-os/brew:latest@sha256:76e03a8e391b7a333fa9a857ba930e9b8d95c674418db3d09888ce972382db88 /system_files /oci/brew
 
