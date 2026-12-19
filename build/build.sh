@@ -14,6 +14,7 @@ OSFORGE_SCRIPTS_TO_USE=(
     "tr-pki"
     "tr-ui"
     "brew"
+    "nextcloud-office"
     "google-chrome"
     "vscode"
     "cockpit"
