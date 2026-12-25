@@ -50,7 +50,7 @@ COPY --from=ghcr.io/projectbluefin/common:latest@sha256:09f700aa900a84160e60feb3
 #COPY --from=ghcr.io/ublue-os/akmods:coreos-stable-45-x86_64@sha256:a3e9df2bf3451ef95221033b9319e5a9fbe8e274a3c855f9bc9988796e3bd068 / /oci/akmods
 COPY --from=ghcr.io/ublue-os/akmods:main-45-x86_64@sha256:eba65f3b7bb9b205c8c0fcf4b026f49600de5c36643644a9704720094f1bf012 / /oci/akmods
 # This is brew
-COPY --from=ghcr.io/ublue-os/brew:latest@sha256:76e03a8e391b7a333fa9a857ba930e9b8d95c674418db3d09888ce972382db88 /system_files /oci/brew
+COPY --from=ghcr.io/ublue-os/brew:latest@sha256:f125ff47eccf26582d808605a6ec432e9c26fd1a98f1f45658fcd29e683abd4b /system_files /oci/brew
 
 # Copy from submodule.  We put it under /oci for convenience
 COPY tr-osforge/reusable_scripting /oci/tr-osforge
